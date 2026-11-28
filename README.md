@@ -16,7 +16,7 @@
 | 2 | `m02_variables_datatypes_concatenation` — Змінні та типи даних | ✅ |
 | 3 | `m03_arithmetic_operators` — Арифметичні оператори | ✅ |
 | 4 | `m04_unary_shorthand_operators` — Унарні та скорочені оператори | ✅ |
-| 5 | `m05_relational_logical_operators` — Оператори порівняння та логічні оператори | ❌ |
+| 5 | `m05_relational_logical_operators` — Оператори порівняння та логічні оператори | ✅ |
 | 6 | `m06_selection_statements` — Умовні оператори | ❌ |
 | 7 | `m07_loops` — Цикли | ❌ |
 | 8 | `m08_methods` — Методи | ❌ |
