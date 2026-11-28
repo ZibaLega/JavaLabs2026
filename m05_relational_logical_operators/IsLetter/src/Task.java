@@ -6,7 +6,7 @@ public class Task {
         c = args.length > 0 ? args[0].charAt(0) : c;
         //--------------------------------
 
-        //Write your solution here
-
+        boolean isLetter = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z');
+        System.out.println("isLetter = " + isLetter);
     }
 }

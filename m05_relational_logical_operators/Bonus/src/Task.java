@@ -9,7 +9,7 @@ public class Task {
         department = args.length > 0 ? Integer.parseInt(args[1]) : department;
         //--------------------------------
 
-        //Write your solution here
-
+        boolean hasBonus = yearsWithCompany >= 5 && (department == 10 || department == 15);
+        System.out.println("hasBonus = " + hasBonus);
     }
 }

@@ -11,7 +11,7 @@ public class Task {
         hasDriverLicense = args.length > 0 ? Boolean.parseBoolean(args[2]) : hasDriverLicense;
         //--------------------------------
 
-        //Write your solution here
-
+        boolean allowedToDrive = (age >= 18 && hasDriverLicense) || (age >= 15.5 && hasLearningPermit);
+        System.out.println("Is Mike allowed to drive? " + allowedToDrive);
     }
 }
