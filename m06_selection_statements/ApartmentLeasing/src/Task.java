@@ -10,6 +10,20 @@ public class Task {
         numberOfBedrooms = args.length > 0 ? Integer.parseInt(args[0]) : numberOfBedrooms;
         //--------------------------------
 
-        //Write your solution here
+        switch (numberOfBedrooms) {
+            case 1 -> {
+                System.out.println("One Bedroom Selected");
+                System.out.println("Starting Price: 1100");
+            }
+            case 2 -> {
+                System.out.println("Two Bedroom Selected");
+                System.out.println("Starting Price: 1850");
+            }
+            case 3 -> {
+                System.out.println("Three Bedroom Selected");
+                System.out.println("Starting Price: 2550");
+            }
+            default -> System.out.println("Sorry, we do not offer that many bedrooms");
+        }
     }
 }

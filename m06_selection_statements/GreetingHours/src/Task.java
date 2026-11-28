@@ -7,6 +7,14 @@ public class Task {
         hour = args.length > 0 ? Integer.parseInt(args[0]) : hour;
         //--------------------------------
 
-        //Write your solution here
+        if (hour >= 5 && hour <= 11) {
+            System.out.println("Good morning");
+        } else if (hour >= 12 && hour <= 17) {
+            System.out.println("Good afternoon");
+        } else if ((hour >= 18 && hour <= 23) || (hour >= 0 && hour <= 4)) {
+            System.out.println("Good evening");
+        } else {
+            System.out.println("Invalid hour");
+        }
     }
 }

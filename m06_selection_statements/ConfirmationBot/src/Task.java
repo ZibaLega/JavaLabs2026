@@ -7,8 +7,13 @@ public class Task {
         response = args.length > 0 ? args[0].charAt(0) : response;
         //--------------------------------
 
+        String message = switch (response) {
+            case 'y' -> "Your request is being processed";
+            case 'n' -> "Thank you for your consideration";
+            case 'h' -> "Sorry, no live agents are currently available";
+            default -> "Invalid entry, please try again";
+        };
 
-        //Write your solution here
-
+        System.out.println(message);
     }
 }

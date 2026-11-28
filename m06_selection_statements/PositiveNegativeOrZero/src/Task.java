@@ -7,7 +7,12 @@ public class Task {
         num = args.length > 0 ? Integer.parseInt(args[0]) : num;
         //--------------------------------
 
-        //Write your solution here
-
+        if (num > 0) {
+            System.out.println("positive");
+        } else if (num < 0) {
+            System.out.println("negative");
+        } else {
+            System.out.println("zero");
+        }
     }
 }

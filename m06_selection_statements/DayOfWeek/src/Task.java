@@ -7,6 +7,17 @@ public class Task {
         day = args.length > 0 ? Integer.parseInt(args[0]) : day;
         //--------------------------------
 
-        //Write your solution here
+        String result = switch (day) {
+            case 1 -> "Monday";
+            case 2 -> "Tuesday";
+            case 3 -> "Wednesday";
+            case 4 -> "Thursday";
+            case 5 -> "Friday";
+            case 6 -> "Saturday";
+            case 7 -> "Sunday";
+            default -> "No such a day";
+        };
+
+        System.out.println(result);
     }
 }
