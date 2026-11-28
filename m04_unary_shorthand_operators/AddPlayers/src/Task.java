@@ -5,7 +5,9 @@ public class Task {
         players = args.length > 0 ? Integer.parseInt(args[0]) : players;
         //-----------------------------------
 
-        //Write your solution here
+        players +=4;
+        System.out.println("players = " + players);
+
 
     }
 }
