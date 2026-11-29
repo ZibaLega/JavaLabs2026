@@ -18,7 +18,7 @@
 | 4 | `m04_unary_shorthand_operators` — Унарні та скорочені оператори | ✅ |
 | 5 | `m05_relational_logical_operators` — Оператори порівняння та логічні оператори | ✅ |
 | 6 | `m06_selection_statements` — Умовні оператори | ✅ |
-| 7 | `m07_loops` — Цикли | ❌ |
+| 7 | `m07_loops` — Цикли | ✅ |
 | 8 | `m08_methods` — Методи | ❌ |
 | 9 | `m09_class_object` — Класи та об'єкти | ❌ |
 | 10 | `m10_string` — Рядки (`String`) | ❌ |
