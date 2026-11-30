@@ -5,7 +5,7 @@ public class Task {
 
     public static void cube(int n){
 
-        //Write your solution here
+        System.out.println(n + " * " + n + " * " + n + " = " + (n * n * n));
 
     }
 
