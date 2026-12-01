@@ -1,4 +1,3 @@
-
 public class Task {
     public static void main(String[] args) {
         System.out.println(uniqueChars("java"));
@@ -9,7 +8,12 @@ public class Task {
 
         String unique = "";
 
-        //Write your solution here
+        for (int i = 0; i < str.length(); i++) {
+            String eachChar = "" + str.charAt(i);
+            if (!unique.contains(eachChar)) {
+                unique += eachChar;
+            }
+        }
 
         return unique;
     }

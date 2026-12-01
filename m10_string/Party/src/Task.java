@@ -8,9 +8,21 @@ public class Task {
         String moreGuests = "yes";
 
         do {
-            //Write your solution here
+            System.out.println("Please enter the guest's name:");
+            String name = input.nextLine();
 
-        } while (moreGuests.equalsIgnoreCase("yes")); // if the String is anything besides yes then the loop stops
+            if (!guestList.contains(name)) {
+                if (guestList.equals("Guests' list: ")) {
+                    guestList += name;
+                } else {
+                    guestList += ", " + name;
+                }
+            }
+
+            System.out.println("Do you want to enter another guest's name?");
+            moreGuests = input.nextLine();
+
+        } while (moreGuests.equalsIgnoreCase("yes"));
 
         System.out.println(guestList);
 

@@ -1,4 +1,3 @@
-
 public class Task {
     public static void main(String[] args) {
         System.out.println(wordCount("one two three"));
@@ -6,8 +5,7 @@ public class Task {
     }
 
     public static int wordCount(String words) {
-
-        //Write your solution here
+        return words.trim().isEmpty() ? 0 : words.trim().split(" ").length;
     }
 
 }
