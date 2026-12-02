@@ -7,9 +7,9 @@ public class Task {
     }
 
     public static int[] addToArray(int[] nums, int newElement) {
-
-        //Write your solution here
-
+        int[] result = Arrays.copyOf(nums, nums.length + 1);
+        result[result.length - 1] = newElement;
+        return result;
     }
 
 }

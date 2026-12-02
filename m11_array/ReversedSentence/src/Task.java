@@ -1,4 +1,3 @@
-
 public class Task {
     public static void main(String[] args) {
         System.out.println(reverseSentence("Java is fun"));
@@ -6,9 +5,17 @@ public class Task {
     }
 
     public static String reverseSentence(String sentence){
+        String[] words = sentence.split(" ");
+        String reversed = "";
 
-        //Write your solution here
+        for (int i = words.length - 1; i >= 0; i--) {
+            reversed += words[i];
+            if (i > 0) {
+                reversed += " ";
+            }
+        }
 
+        return reversed;
     }
 
 }

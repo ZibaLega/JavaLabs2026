@@ -7,9 +7,31 @@ public class Task {
     }
 
     public static String[] shortestWords(String str){
+        String[] words = str.split(", ");
 
-        //Write your solution here
+        int minLength = words[0].length();
+        for (String word : words) {
+            if (word.length() < minLength) {
+                minLength = word.length();
+            }
+        }
 
+        int count = 0;
+        for (String word : words) {
+            if (word.length() == minLength) {
+                count++;
+            }
+        }
+
+        String[] result = new String[count];
+        int index = 0;
+        for (String word : words) {
+            if (word.length() == minLength) {
+                result[index++] = word;
+            }
+        }
+
+        return result;
     }
 
 }

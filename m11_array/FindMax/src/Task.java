@@ -1,4 +1,3 @@
-
 public class Task {
     public static void main(String[] args) {
         System.out.println(findMax(new int[]{2, 4, 2, 3, -2}));
@@ -7,8 +6,13 @@ public class Task {
     }
 
     public static int findMax(int[] nums){
-
-        //Write your solution here
-
+        int max = nums[0];
+        for (int num : nums) {
+            if (num > max) {
+                max = num;
+            }
+        }
+        return max;
     }
+
 }

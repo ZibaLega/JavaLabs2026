@@ -1,4 +1,3 @@
-
 public class Task {
     public static void main(String[] args) {
         System.out.println(longestWord(new String[]{"aaa", "bbbbb", "whasstupppp", "longg", "jaaaaavvaaaaaaaaaa"}));
@@ -6,9 +5,13 @@ public class Task {
     }
 
     public static String longestWord(String[] words){
-
-        //Write your solution here
-
+        String longest = words[0];
+        for (String word : words) {
+            if (word.length() > longest.length()) {
+                longest = word;
+            }
+        }
+        return longest;
     }
 
 }

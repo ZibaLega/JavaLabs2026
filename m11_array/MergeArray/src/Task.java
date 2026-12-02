@@ -8,9 +8,20 @@ public class Task {
     }
 
     public static int[] mergeArray(int[] nums1, int[] nums2){
+        int[] merged = new int[nums1.length + nums2.length];
+        int index = 0;
+        int maxLen = Math.max(nums1.length, nums2.length);
 
-        //Write your solution here
+        for (int i = 0; i < maxLen; i++) {
+            if (i < nums1.length) {
+                merged[index++] = nums1[i];
+            }
+            if (i < nums2.length) {
+                merged[index++] = nums2[i];
+            }
+        }
 
+        return merged;
     }
 
 }
