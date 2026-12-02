@@ -12,9 +12,17 @@ public class Task {
     }
 
     public static int refuels(ArrayList<Integer> deliveries, int gasTank){
+        int totalFuel = 0;
+        for (int fuel : deliveries) {
+            totalFuel += fuel;
+        }
 
-        //Write your solution here
+        int stops = totalFuel / gasTank;
+        if (totalFuel % gasTank > 0) {
+            stops++;
+        }
 
+        return stops;
     }
 
 }

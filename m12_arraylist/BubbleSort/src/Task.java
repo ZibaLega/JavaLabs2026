@@ -9,9 +9,16 @@ public class Task {
     }
 
     public static ArrayList<Integer> sort(ArrayList<Integer> nums) {
-
-        //Write your solution here
-
+        for (int i = 0; i < nums.size() - 1; i++) {
+            for (int j = 0; j < nums.size() - 1 - i; j++) {
+                if (nums.get(j) > nums.get(j + 1)) {
+                    int temp = nums.get(j);
+                    nums.set(j, nums.get(j + 1));
+                    nums.set(j + 1, temp);
+                }
+            }
+        }
+        return nums;
     }
 
 }

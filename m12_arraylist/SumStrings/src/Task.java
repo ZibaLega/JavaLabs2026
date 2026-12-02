@@ -7,13 +7,20 @@ public class Task {
         System.out.println("getSum([\"123\", \"34\", \"513\"]) -> " + getSum(new ArrayList<>(Arrays.asList("123", "34", "513"))));
         System.out.println("getSum([\"4913\", \"1248\"]) -> " + getSum(new ArrayList<>(Arrays.asList("4913", "1248"))));
         System.out.println("getSum([\"00110101\", \"12452\", \"3111\"]) -> " + getSum(new ArrayList<>(Arrays.asList("00110101", "12452", "3111"))));
-
     }
 
     public static ArrayList<Integer> getSum(ArrayList<String> digits) {
+        ArrayList<Integer> sums = new ArrayList<>();
 
-        //Write your solution here
+        for (String str : digits) {
+            int sum = 0;
+            for (char ch : str.toCharArray()) {
+                sum += Character.getNumericValue(ch);
+            }
+            sums.add(sum);
+        }
 
+        return sums;
     }
 
 }

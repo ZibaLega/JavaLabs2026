@@ -7,18 +7,24 @@ public class Task {
         ArrayList<Double> list = new ArrayList<>(List.of(300000.0, 200000.0, 250000.0, 250000.0));
         System.out.println(calculateSales(list));
 
-        list = new ArrayList<>(List.of(300000.0, 200000.0, 250000.0, 1000000.0, 15000000.0));
+        list = new ArrayList<>(List.of(300000.0, 200000.0, 250000.0, 1000000.0, 1500000.0));
         System.out.println(calculateSales(list));
 
         list = new ArrayList<>(List.of(3000000.0, 5000.0, 250000.0, 1000000.0, 3500000.0));
         System.out.println(calculateSales(list));
-
     }
 
     public static boolean calculateSales(ArrayList<Double> sales) {
+        double totalSales = 0;
 
-        //Write your solution here
+        for (double branchSale : sales) {
+            if (branchSale < 30000) {
+                return false;
+            }
+            totalSales += branchSale;
+        }
 
+        return totalSales >= 3_000_000;
     }
 
 }
