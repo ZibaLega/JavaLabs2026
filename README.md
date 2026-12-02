@@ -22,4 +22,4 @@
 | 9 | `m09_class_object` — Класи та об'єкти | ✅ |
 | 10 | `m10_string` — Рядки (`String`) | ✅ |
 | 11 | `m11_array` — Масиви | ✅ |
-| 12 | `m12_arraylist` — Списки (`ArrayList`) | ❌ |
+| 12 | `m12_arraylist` — Списки (`ArrayList`) | ✅ |
